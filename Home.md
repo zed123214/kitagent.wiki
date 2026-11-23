@@ -2,6 +2,8 @@ KitAgent 是面向算子开发与性能优化的 Coding Agent。你可以把算�
 
 ## 跟着 Equal 跑一次开发任务
 
+**[打开 Equal 实战手册](https://github.com/zed123214/kitagent/wiki/Equal-实战手册)** · 启动离线工作台，走过三次审批，对照 75 个用例和三组 CPU 计时。
+
 Equal 对两个输入逐元素比较。如果其中一个输入是标量，输出的每个位置都要和这个标量比较。项目用这个例子演示怎样把一句需求变成可验证的实现。
 
 1. **看演示。** 从读取规格开始，跟踪 Agent 如何修改广播逻辑、运行正确性测试，再比较候选实现与基线的耗时。[Equal 开发演示](https://github.com/zed123214/kitagent#demo)
