@@ -72,3 +72,5 @@ uv run --frozen --extra web agentrt-web --core-port 7438
 | `reports/<run_id>.md` | Agent 写入工作目录并读回的算子开发报告 |
 
 [查看本轮完成画面](https://raw.githubusercontent.com/wiki/zed123214/kitagent/media/equal/result.png) · [阅读基线和用例](https://github.com/zed123214/kitagent/blob/947e858/src/agent_runtime/web/demo_operator.py) · [查看浏览器验收](https://github.com/zed123214/kitagent/blob/947e858/frontend/e2e/workbench.spec.ts)
+
+在自己的机器上跑过？欢迎到 [Equal 开发实录](https://github.com/zed123214/kitagent/discussions/26) 分享输入形状、Python 版本和测量结果。
